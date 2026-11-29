@@ -69,7 +69,7 @@ This project analyzes Airbnb listings across New York City to understand pricing
 
 ## Dashboard Preview
 
-![NYC Airbnb Dashboard](PowerBI/NYC_Airbnb_Dashboard.png)
+![NYC Airbnb Dashboard](NYC_Airbnb_Dashboard.png)
 
 ## Limitations
 Missing prices were filled using the median, and extreme price outliers were removed. Therefore, pricing results represent the cleaned dataset rather than the complete original market. Availability does not directly represent occupancy.
