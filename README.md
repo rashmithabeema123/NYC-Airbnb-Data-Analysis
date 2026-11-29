@@ -20,12 +20,14 @@ This project analyzes Airbnb listings across New York City to understand pricing
 - DAX
 
 ## Dataset Information
-- Source: Inside Airbnb
-- Location: New York City
+- Source: [Inside Airbnb](https://insideairbnb.com/get-the-data/)
+- Data License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Location: New York City, USA
 - Original records: 29,918
 - Cleaned records: 25,440
 - Original columns: 19
 - Final columns: 21
+- Data cleaned and transformed using Python and Pandas.
 
 ## Project Workflow
 
